@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Create Foundry browser agent",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "program": "${workspaceFolder}\\agent\\main.py",
+      "args": ["create"],
+      "console": "integratedTerminal",
+      "envFile": "${workspaceFolder}\\.env"
+    },
+    {
+      "name": "Run Foundry browser agent",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "program": "${workspaceFolder}\\agent\\main.py",
+      "args": ["run", "Visit https://example.com and report the page title and visible description."],
+      "console": "integratedTerminal",
+      "envFile": "${workspaceFolder}\\.env"
+    }
+  ]
+}

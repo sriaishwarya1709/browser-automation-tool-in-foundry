@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Validate Bicep",
+      "type": "shell",
+      "command": "az bicep build --file .\\infra\\main.bicep --stdout > $null",
+      "problemMatcher": []
+    },
+    {
+      "label": "Test agent",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "unittest", "discover", "-s", "tests", "-v"],
+      "problemMatcher": []
+    }
+  ]
+}
